@@ -16,3 +16,9 @@ Se creó un presupuesto llamado spark-glue-workshop-budget para controlar los co
 ![Bucket del Data Lake](evidence/step_2_s3_bucket.png)
 
 Se creó el bucket `spark-glue-workshop-datalake-drp-01` en la región `us-east-1`, con las carpetas necesarias para el Data Lake: `bronze/`, `silver/`, `gold/`, `athena-results/` y `temp/`.
+
+### Paso 5 — Job Bronze → Silver completado
+
+![Job Bronze a Silver con estado Succeeded](evidence/step_5_glue_silver_succeeded.png)
+
+El job `spark-glue-workshop-bronze-to-silver` finalizó con estado `Succeeded`. Con esto se evidencia que los CSV de la capa Bronze fueron leídos, limpiados, tipados y escritos en formato Parquet en la capa Silver.
