@@ -22,3 +22,9 @@ Se creó el bucket `spark-glue-workshop-datalake-drp-01` en la región `us-east-
 ![Job Bronze a Silver con estado Succeeded](evidence/step_5_glue_silver_succeeded.png)
 
 El job `spark-glue-workshop-bronze-to-silver` finalizó con estado `Succeeded`. Con esto se evidencia que los CSV de la capa Bronze fueron leídos, limpiados, tipados y escritos en formato Parquet en la capa Silver.
+
+### Paso 6 — Job Silver → Gold completado
+
+![Job Silver a Gold con estado Succeeded](evidence/step_6_glue_gold_succeeded.png)
+
+El job `spark-glue-workshop-silver-to-gold` finalizó con estado `Succeeded`. Con esto se evidencia que los datos limpios de Silver fueron transformados en un modelo estrella dentro de la capa Gold.
