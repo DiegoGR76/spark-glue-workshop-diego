@@ -34,3 +34,9 @@ El job `spark-glue-workshop-silver-to-gold` finalizó con estado `Succeeded`. Co
 ![Pipeline orquestado con ambos estados completados](evidence/step_7_step_functions.png)
 
 La máquina de estado `spark-glue-workshop-orchestrator` ejecutó correctamente el flujo completo, primero `BronzeToSilver` y luego `SilverToGold`, sin intervención manual entre un job y el otro.
+
+### Paso 8 — Consultas analíticas en Athena
+
+![Consulta de negocio ejecutada sobre el modelo Gold](evidence/step_8_athena_queries.png)
+
+Se crearon las tablas externas en Athena sobre la capa Gold y se ejecutaron consultas analíticas para responder preguntas de negocio usando SQL directamente sobre los archivos Parquet almacenados en S3.
