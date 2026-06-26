@@ -10,3 +10,9 @@ construido con AWS Glue Studio, Step Functions y Athena.
 ![Budget creado en Billing](evidence/step_0_budget.png)
 
 Se creó un presupuesto llamado spark-glue-workshop-budget para controlar los costos del taller antes de crear recursos en AWS.
+
+### Paso 2 — Bucket S3 con las 5 carpetas
+
+![Bucket del Data Lake](evidence/step_2_s3_bucket.png)
+
+Se creó el bucket `spark-glue-workshop-datalake-drp-01` en la región `us-east-1`, con las carpetas necesarias para el Data Lake: `bronze/`, `silver/`, `gold/`, `athena-results/` y `temp/`.
