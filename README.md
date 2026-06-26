@@ -28,3 +28,9 @@ El job `spark-glue-workshop-bronze-to-silver` finalizó con estado `Succeeded`. 
 ![Job Silver a Gold con estado Succeeded](evidence/step_6_glue_gold_succeeded.png)
 
 El job `spark-glue-workshop-silver-to-gold` finalizó con estado `Succeeded`. Con esto se evidencia que los datos limpios de Silver fueron transformados en un modelo estrella dentro de la capa Gold.
+
+### Paso 7 — Orquestación con Step Functions
+
+![Pipeline orquestado con ambos estados completados](evidence/step_7_step_functions.png)
+
+La máquina de estado `spark-glue-workshop-orchestrator` ejecutó correctamente el flujo completo, primero `BronzeToSilver` y luego `SilverToGold`, sin intervención manual entre un job y el otro.
